@@ -7,12 +7,12 @@ TCP = (Transmission Control Protocol) är ett protokoll som används för huvudd
 ## mysql
 MySQL är en databashanterare. Den hanterar webbklientens databaser
 
-ssh
+## ssh
 SSH = (Secure Shell) är ett protokoll för att ansluta sig säkert mot andra datorer över Internet.
 
-UDP
+##  UDP
 User Datagram Protocol (UDP) är ett förbindelselöst protokoll i transportskiktet för att skicka datagram över ett IP nätverk. 
 
-portar
+## portar
 
-wifi/säkerhet
+## wifi/säkerhet
